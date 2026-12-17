@@ -1,0 +1,100 @@
+{
+  "format": "rm75-point-site-v1",
+  "sdk_version": "1.1.4",
+  "robot_ip": "192.168.1.18",
+  "robot_port": 8080,
+  "feedback_ip": "192.168.1.100",
+  "feedback_port": 8089,
+  "feedback_cycle_ms": 5,
+  "goal_frame": "robot_base",
+  "joint_names": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "joint_7"
+  ],
+  "joint_sign": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "joint_zero_deg": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "joint_speed_unit": "deg_s",
+  "policy_action_scale": 0.125,
+  "max_tracking_error_rad": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+  ],
+  "max_joint_velocity_rad_s": [
+    0.35,
+    0.25,
+    0.3,
+    0.35,
+    0.35,
+    0.4,
+    0.15
+  ],
+  "max_reference_velocity_rad_s": [
+    0.22,
+    0.15,
+    0.19,
+    0.23,
+    0.21,
+    0.25,
+    0.09
+  ],
+  "max_feedback_age_s": 0.04,
+  "max_control_gap_s": 0.04,
+  "stop_timeout_s": 3.0,
+  "stop_mode": "quick",
+  "stop_velocity_threshold_rad_s": 0.007,
+  "prepare_timeout_s": 60.0,
+  "prepare_speed_percent": 5,
+  "expected_install_pose_deg": [
+    180.0,
+    0.0,
+    0.0
+  ],
+  "expected_tool": {
+    "name": "minisci",
+    "pose": [
+      0.0,
+      0.0,
+      0.19,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "payload": 0.46,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 60.0
+  },
+  "calibration_confirmed": true,
+  "velocity_units_confirmed": true,
+  "installation_payload_confirmed": true,
+  "tcp_and_scene_confirmed": true,
+  "motion_limits_confirmed": true,
+  "physical_stop_confirmed": true,
+  "stop_behavior_confirmed": true
+}

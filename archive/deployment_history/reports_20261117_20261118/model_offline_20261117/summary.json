@@ -1,0 +1,22 @@
+{
+  "software_contract_passed": true,
+  "obs_dim": 28,
+  "action_dim": 7,
+  "initial_q_rad": [
+    0.016827387604270074,
+    0.4607004885543582,
+    -0.031185469006848786,
+    1.445110290893904,
+    0.0030399552114755177,
+    0.5542457861734021,
+    -0.00033601960865677045
+  ],
+  "initial_tcp_base_m": [
+    0.4028305113315582,
+    -0.0035719210281968117,
+    0.2890046238899231
+  ],
+  "configuration_calibrated": false,
+  "devices_connected": false,
+  "motion_readiness_verified": false
+}

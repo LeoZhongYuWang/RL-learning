@@ -1,0 +1,223 @@
+{
+  "mode": "run",
+  "error": null,
+  "frames": 1082,
+  "actor_evaluations": 1081,
+  "sent_reference_packets": 1081,
+  "position_threshold_observed": true,
+  "physical_success_verified": false,
+  "actor_sha256": "cf9b949b01f67df0d0477956989d4df584f8808b0d9972ba79dd24e3d9d5e9b3",
+  "source_sha256": "75ebb95c10b4fb309fafc450fa9ba1c89ad6310b65f8adc0c054fbd67cd8a44c",
+  "policy_action_scale": 0.125,
+  "max_feedback_age_s": 0.006869413,
+  "max_control_gap_s": 0.020049719998496585,
+  "target_base_m": [
+    -0.3586338205594375,
+    -0.11571698352675591,
+    0.2905
+  ],
+  "seed": 51,
+  "controller_before": {
+    "sdk_version": "1.1.4",
+    "robot_info": {
+      "arm_dof": 7,
+      "arm_model": "RM_75",
+      "force_type": "B",
+      "robot_controller_version": 3
+    },
+    "software": {
+      "product_version": "RM75-BI",
+      "algorithm_info": {
+        "version": "1.6.0-c64b4fd9"
+      },
+      "ctrl_info": {
+        "build_time": "2026/05/07 16:40:23",
+        "version": "V1.7.5-b570c1e"
+      },
+      "dynamic_info": {
+        "model_version": "1"
+      },
+      "plan_info": {
+        "build_time": "2026/05/07 16:40:41",
+        "version": "V1.7.5-05590ea"
+      }
+    },
+    "run_mode": 1,
+    "current_state": {
+      "joint": [
+        0.9620000123977661,
+        26.395999908447266,
+        -1.7860000133514404,
+        82.79900360107422,
+        0.17100000381469727,
+        31.756000518798828,
+        -0.02199999988079071
+      ],
+      "pose": [
+        0.522523,
+        0.006663,
+        -0.141476,
+        0.014,
+        -0.681,
+        -3.138
+      ],
+      "err": {
+        "err_len": 1,
+        "err": [
+          "0"
+        ]
+      }
+    },
+    "install_pose_deg": [
+      180.0,
+      0.0,
+      0.0
+    ],
+    "tool": {
+      "name": "minisci",
+      "pose": [
+        0.0,
+        0.0,
+        0.19,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "payload": 0.46,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 60.0
+    },
+    "work_frame": {
+      "name": "World",
+      "pose": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "payload": 0.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "lower_deg": [
+      -178.0,
+      -130.0,
+      -178.0,
+      -135.0,
+      -178.0,
+      -128.0,
+      -360.0
+    ],
+    "upper_deg": [
+      178.0,
+      130.0,
+      178.0,
+      135.0,
+      178.0,
+      128.0,
+      360.0
+    ],
+    "max_speed_deg_s": [
+      180.0,
+      180.0,
+      225.0,
+      225.0,
+      225.0,
+      225.0,
+      225.0
+    ],
+    "max_acc_deg_s2": [
+      600.0,
+      600.0,
+      600.0,
+      600.0,
+      600.0,
+      600.0,
+      600.0
+    ],
+    "feedback": {
+      "cycle": 1,
+      "enable": true,
+      "port": 8089,
+      "force_coordinate": -1,
+      "ip": "192.168.1.100",
+      "custom_config": {
+        "joint_speed": 1,
+        "lift_state": 1,
+        "expand_state": 1,
+        "hand_state": 0,
+        "arm_current_status": 1,
+        "aloha_state": 0,
+        "plus_base": 0,
+        "plus_state": 0
+      }
+    },
+    "motion_requested": false
+  },
+  "entry_arm_status": 0,
+  "fixed_start_error_rad": [
+    3.731998370278683e-05,
+    3.83014956252814e-05,
+    2.1017802427986815e-05,
+    3.982672576263724e-05,
+    3.0824003903573254e-06,
+    9.80144664874949e-07,
+    4.795282470138745e-05
+  ],
+  "fixed_start_passed": true,
+  "final_distance_m": 0.049758745560884936,
+  "min_distance_m": 0.049758745560884936,
+  "motion_attempted": true,
+  "elapsed_s": 21.620415919998777,
+  "stop_requested": true,
+  "stop_mode": "quick",
+  "stop_frames": 189,
+  "stop_elapsed_s": 1.008425387000898,
+  "stop_velocity_threshold_rad_s": 0.007,
+  "max_stop_speed_rad_s": 0.07958701289225602,
+  "observed_stop_statuses": [
+    0,
+    5
+  ],
+  "stop_initial_q_deg": [
+    -35.40700149536133,
+    -33.91600036621094,
+    -92.33999633789062,
+    101.23899841308594,
+    -88.45999908447266,
+    46.49800109863281,
+    -35.96099853515625
+  ],
+  "stopped_q_deg": [
+    -35.07099914550781,
+    -34.597999572753906,
+    -93.83499908447266,
+    100.93800354003906,
+    -90.12699890136719,
+    45.88100051879883,
+    -36.47700119018555
+  ],
+  "stop_post_request_delta_deg": [
+    0.3360023498535156,
+    -0.6819992065429688,
+    -1.4950027465820312,
+    -0.300994873046875,
+    -1.6669998168945312,
+    -0.6170005798339844,
+    -0.5160026550292969
+  ],
+  "stopped_speed_native": [
+    0.0,
+    -0.11999999731779099,
+    -0.23999999463558197,
+    0.0,
+    -0.11999999731779099,
+    0.0,
+    0.0
+  ],
+  "stationary_feedback_confirmed": true
+}

@@ -1,0 +1,106 @@
+{
+  "format": "rm75-point-actor-v1",
+  "obs_dim": 28,
+  "action_dim": 7,
+  "joint_names": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "joint_7"
+  ],
+  "control_period_s": 0.02,
+  "obs_order": [
+    "q:7",
+    "dq:7",
+    "requested_reference_minus_q:7",
+    "base_tcp:3",
+    "base_goal:3",
+    "model_collision:1"
+  ],
+  "action": "tanh(actor_mean(obs)); cumulative joint reference",
+  "action_scale_rad": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+  ],
+  "dist_success_thresh_m": 0.05,
+  "initial_q_rad": [
+    0.016827387604270074,
+    0.4607004885543582,
+    -0.031185469006848786,
+    1.445110290893904,
+    0.0030399552114755177,
+    0.5542457861734021,
+    -0.00033601960865677045
+  ],
+  "initial_tcp_base_m": [
+    0.4028305008737396,
+    -0.003571921116559391,
+    0.2890046206485367
+  ],
+  "initial_source": "Current LegacyRM75ObservationEnv.reset(seed=42), IK enabled, default warmup; selected deployment start, not recovered training metadata",
+  "joint_limits_rad": [
+    [
+      -3.106,
+      3.106
+    ],
+    [
+      -2.2689,
+      2.2689
+    ],
+    [
+      -3.106,
+      3.106
+    ],
+    [
+      -2.356,
+      2.356
+    ],
+    [
+      -3.106,
+      3.106
+    ],
+    [
+      -2.234,
+      2.234
+    ],
+    [
+      -6.28,
+      6.28
+    ]
+  ],
+  "tcp_site": "ee_site",
+  "goal_box_base_m": [
+    -0.5,
+    -0.35,
+    -0.3,
+    0.3,
+    0.2905
+  ],
+  "source_checkpoint": "/home/zhongyu/wzy_master/acRM75-RL/runs/RM75-v0__RM75-v4-high-success__1__1791429044/RM75-v4-high-success.best.cleanrl_model",
+  "source_sha256": "75ebb95c10b4fb309fafc450fa9ba1c89ad6310b65f8adc0c054fbd67cd8a44c",
+  "export_max_abs_error": 0.0,
+  "model_inputs_sha256": {
+    "env_rm75.py": "0d3e4bf676786734a0c039768f616cf753d44468d2faedd3123755988a039ae6",
+    "Scripts/visualize_agent.py": "1728708e942fa66621a0e0c6c656ed034f8ffbda594da156cf72aa47c0d64894",
+    "assets/rm75/rm75.xml": "dac7c1286ba82a8d03e4623cb4db347e76e5c991cec75d452b3af0e394f163ec",
+    "assets/rm75/rm75_imported.xml": "9f66edfdfbb9d2777d020ac0f042f22c9f37009d2ee6e4c9dfe470d0eb26072a",
+    "assets/rm75/scene.xml": "58697b533f079d7fc3896a8835fed8500f940dc4d87fc222a7f0bb43b423a46a",
+    "assets/rm75/meshes/base_link.STL": "1518ff4c95ec501172756540cc40f6a072a47ad84249259cb4c98c35d12cc37e",
+    "assets/rm75/meshes/link_1.STL": "cde9bb9c6755ed79ab6b85476f3c9e1cda3176268ba7c96c14d65e07e7bac171",
+    "assets/rm75/meshes/link_2.STL": "ad12b9f2fc80edbfbba9e12049c58a36aedddb78d58694f558b6b5ef7331faba",
+    "assets/rm75/meshes/link_3.STL": "4a0b2f1193c05a2846fdd9b6c2333070b6b90957134bb3f22b3e3a67e305e227",
+    "assets/rm75/meshes/link_4.STL": "5d903745e9369009ac064bc24c080d03f503b3386b8e14325a318cf8fde0959d",
+    "assets/rm75/meshes/link_5.STL": "2fc93b2bc970eadca950afa3120129766e2bead60234c6d8752d3b223e407046",
+    "assets/rm75/meshes/link_6.STL": "f9d0216056f7e1512858033163b0415973e1db573a1fee5af1609171967c043f",
+    "assets/rm75/meshes/link_7.STL": "a491f4471cf587b0a64c9c25424fd2b096b14f0028b67d0909233bf6f6a947df"
+  },
+  "actor_sha256": "cf9b949b01f67df0d0477956989d4df584f8808b0d9972ba79dd24e3d9d5e9b3"
+}

@@ -1,0 +1,332 @@
+{
+  "summaries": [
+    {
+      "gravity_z": -9.81,
+      "target_mode": "fixed",
+      "episodes": 1,
+      "success_rate": 0.0,
+      "legacy_success_rate": 1.0,
+      "deployment_blocked_rate": 1.0,
+      "mean_final_distance_m": 0.04940260609945095,
+      "mean_min_distance_m": 0.04940260609945095,
+      "max_tracking_error_rad": 0.3241833709562397
+    },
+    {
+      "gravity_z": -9.81,
+      "target_mode": "random",
+      "episodes": 3,
+      "success_rate": 0.0,
+      "legacy_success_rate": 0.6666666666666666,
+      "deployment_blocked_rate": 1.0,
+      "mean_final_distance_m": 0.05574548521122894,
+      "mean_min_distance_m": 0.04992484893324698,
+      "max_tracking_error_rad": 0.32096861255234954
+    },
+    {
+      "gravity_z": 9.81,
+      "target_mode": "fixed",
+      "episodes": 1,
+      "success_rate": 0.0,
+      "legacy_success_rate": 0.0,
+      "deployment_blocked_rate": 1.0,
+      "mean_final_distance_m": 0.08010820047557145,
+      "mean_min_distance_m": 0.05948144074745852,
+      "max_tracking_error_rad": 0.32458180047483765
+    },
+    {
+      "gravity_z": 9.81,
+      "target_mode": "random",
+      "episodes": 3,
+      "success_rate": 0.3333333333333333,
+      "legacy_success_rate": 0.3333333333333333,
+      "deployment_blocked_rate": 0.6666666666666666,
+      "mean_final_distance_m": 0.09739395337731686,
+      "mean_min_distance_m": 0.055570761572959045,
+      "max_tracking_error_rad": 0.3213997140856616
+    }
+  ],
+  "episodes": [
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "fixed",
+      "seed": 42,
+      "goal_base_m": [
+        -0.4,
+        0.0,
+        0.2905
+      ],
+      "steps": 142,
+      "success": false,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 66,
+      "deployment_distance_at_block_m": 0.3160772503868912,
+      "final_q_rad": [
+        -0.9094896675502876,
+        -0.6308257574799895,
+        -1.774605424848848,
+        1.6753133495582382,
+        -1.4521069245358127,
+        0.8515745055192777,
+        -0.5924913019076068
+      ],
+      "final_distance_m": 0.04940260609945095,
+      "min_distance_m": 0.04940260609945095,
+      "max_tracking_error_rad": 0.3241833709562397,
+      "max_observation_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 42,
+      "goal_base_m": [
+        -0.3839065927166055,
+        -0.0366729361487686,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 66,
+      "deployment_distance_at_block_m": 0.2923004246621613,
+      "final_q_rad": [
+        0.1691247072632444,
+        -0.5379213933534375,
+        -3.1060295479635798,
+        2.3580720247469413,
+        -3.1059729830888982,
+        1.4953832419192903,
+        -3.0247263081475677
+      ],
+      "final_distance_m": 0.06936608410965693,
+      "min_distance_m": 0.05190417527571106,
+      "max_tracking_error_rad": 0.32096861255234954,
+      "max_observation_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 43,
+      "goal_base_m": [
+        -0.4021551105948634,
+        -0.27373480581660203,
+        0.2905
+      ],
+      "steps": 180,
+      "success": false,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 65,
+      "deployment_distance_at_block_m": 0.3568560539269715,
+      "final_q_rad": [
+        -0.19161581846557987,
+        -0.8110136426337774,
+        -1.9842125236658172,
+        1.5048774938919618,
+        -1.6135978663513728,
+        0.2214026937381589,
+        -0.848596420089085
+      ],
+      "final_distance_m": 0.04857155994657034,
+      "min_distance_m": 0.04857155994657034,
+      "max_tracking_error_rad": 0.2982364577799707,
+      "max_observation_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 44,
+      "goal_base_m": [
+        -0.48161517354891925,
+        -0.14513215513633618,
+        0.2905
+      ],
+      "steps": 177,
+      "success": false,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 65,
+      "deployment_distance_at_block_m": 0.3916743620434763,
+      "final_q_rad": [
+        -0.4167326630394753,
+        -0.8337636313312582,
+        -2.0530168385766765,
+        1.4228156047890939,
+        -1.618059822872117,
+        0.3044959524305285,
+        -0.7932123871126329
+      ],
+      "final_distance_m": 0.04929881157745956,
+      "min_distance_m": 0.04929881157745956,
+      "max_tracking_error_rad": 0.31288690907101036,
+      "max_observation_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "fixed",
+      "seed": 42,
+      "goal_base_m": [
+        -0.4,
+        0.0,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 441,
+      "deployment_distance_at_block_m": 0.13596963808924373,
+      "final_q_rad": [
+        0.06949636963107177,
+        -0.5492471915158074,
+        -3.1059058315494763,
+        2.344334980448348,
+        -3.106000352030009,
+        1.4338237791194024,
+        -2.910316460174811
+      ],
+      "final_distance_m": 0.08010820047557145,
+      "min_distance_m": 0.05948144074745852,
+      "max_tracking_error_rad": 0.32458180047483765,
+      "max_observation_abs_error": 6.705522537231445e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 42,
+      "goal_base_m": [
+        -0.3839065927166055,
+        -0.0366729361487686,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 450,
+      "deployment_distance_at_block_m": 0.12374741842452483,
+      "final_q_rad": [
+        0.15373303493088286,
+        -0.5435346986825924,
+        -3.105911063955138,
+        2.3442165014793,
+        -3.1060019473095655,
+        1.483665240526062,
+        -3.0730928232607697
+      ],
+      "final_distance_m": 0.06461594410644403,
+      "min_distance_m": 0.06068586310972013,
+      "max_tracking_error_rad": 0.3213997140856616,
+      "max_observation_abs_error": 6.705522537231445e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 43,
+      "goal_base_m": [
+        -0.4021551105948634,
+        -0.27373480581660203,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits",
+      "deployment_would_stop_step": 298,
+      "deployment_distance_at_block_m": 0.30361419026902564,
+      "final_q_rad": [
+        0.6303131136346956,
+        -0.5435316035066733,
+        -3.105935619863658,
+        2.344723204278751,
+        -3.106004091308635,
+        1.8031460470504668,
+        -3.8888405327086457
+      ],
+      "final_distance_m": 0.17800761350295327,
+      "min_distance_m": 0.05646811908660372,
+      "max_tracking_error_rad": 0.29881558048519896,
+      "max_observation_abs_error": 7.450580596923828e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 44,
+      "goal_base_m": [
+        -0.48161517354891925,
+        -0.14513215513633618,
+        0.2905
+      ],
+      "steps": 192,
+      "success": true,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.29711603110978607,
+        -0.7687265755700661,
+        -2.155341543357116,
+        1.413391404458819,
+        -1.8089711417370677,
+        0.24419008986183385,
+        -0.8382076751696856
+      ],
+      "final_distance_m": 0.04955830252255329,
+      "min_distance_m": 0.04955830252255329,
+      "max_tracking_error_rad": 0.3133683527240897,
+      "max_observation_abs_error": 4.470348358154297e-08
+    }
+  ],
+  "devices_connected": false,
+  "scope": "One fixed target and N random targets per gravity setting, all from selected seed-42 joint start. Legacy simulation continues after recording the first strict deployment guard failure; success_rate counts only successes without that guard failure. Gravity-only inversion keeps original base-frame geometry. Real controller, ceiling/tool, communication and low-follow dynamics are unmodeled."
+}

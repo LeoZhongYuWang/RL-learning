@@ -226,12 +226,19 @@ __pycache__/
 
 # 训练结果目录
 runs/
+wandb/
 
-# 模型权重与检查点
+# 迁移备份与本地现场配置
+.backup_before_reorg_*/
+config/deployment/site.local.json
+report_work/
+
+# 模型权重与检查点（保留已确认发布的冻结产物）
 *.pt
 *.pth
 *.ckpt
 *.cleanrl_model
+!assets/model/point_actor/actor.pt
 
 # TensorBoard 日志
 events.out.tfevents.*

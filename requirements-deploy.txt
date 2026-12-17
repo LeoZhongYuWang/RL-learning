@@ -1,0 +1,2 @@
+# Install into this project's existing venv; its torch/mujoco/dm_control stay in use.
+robotic-arm==1.1.4

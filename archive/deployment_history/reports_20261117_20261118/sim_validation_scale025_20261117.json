@@ -1,0 +1,441 @@
+{
+  "summaries": [
+    {
+      "gravity_z": -9.81,
+      "target_mode": "fixed",
+      "episodes": 1,
+      "success_rate": 1.0,
+      "legacy_success_rate": 1.0,
+      "deployment_blocked_rate": 0.0,
+      "mean_final_distance_m": 0.049719139976117384,
+      "mean_min_distance_m": 0.049719139976117384,
+      "max_tracking_error_rad": 0.07877342821429886,
+      "max_reference_rate_rad_s": [
+        0.18995511531829834,
+        0.1280074417591095,
+        0.16501931846141815,
+        0.19300627708435059,
+        0.16222189366817474,
+        0.21173609793186188,
+        0.07179884612560272
+      ]
+    },
+    {
+      "gravity_z": -9.81,
+      "target_mode": "random",
+      "episodes": 3,
+      "success_rate": 0.3333333333333333,
+      "legacy_success_rate": 0.3333333333333333,
+      "deployment_blocked_rate": 0.0,
+      "mean_final_distance_m": 0.14741496400082943,
+      "mean_min_distance_m": 0.09303307039327009,
+      "max_tracking_error_rad": 0.07729045371696694,
+      "max_reference_rate_rad_s": [
+        0.1871805489063263,
+        0.12744084000587463,
+        0.16344861686229706,
+        0.194829061627388,
+        0.1761118322610855,
+        0.210484579205513,
+        0.07731775939464569
+      ]
+    },
+    {
+      "gravity_z": 9.81,
+      "target_mode": "fixed",
+      "episodes": 1,
+      "success_rate": 1.0,
+      "legacy_success_rate": 1.0,
+      "deployment_blocked_rate": 0.0,
+      "mean_final_distance_m": 0.04991886215615131,
+      "mean_min_distance_m": 0.04991886215615131,
+      "max_tracking_error_rad": 0.07847541906600503,
+      "max_reference_rate_rad_s": [
+        0.18575726449489594,
+        0.12685663998126984,
+        0.1643143743276596,
+        0.18558639287948608,
+        0.16096137464046478,
+        0.2050197422504425,
+        0.07040120661258698
+      ]
+    },
+    {
+      "gravity_z": 9.81,
+      "target_mode": "random",
+      "episodes": 3,
+      "success_rate": 0.0,
+      "legacy_success_rate": 0.0,
+      "deployment_blocked_rate": 0.6666666666666666,
+      "mean_final_distance_m": 0.17402376970903397,
+      "mean_min_distance_m": 0.09661346323958851,
+      "max_tracking_error_rad": 0.0769708255028562,
+      "max_reference_rate_rad_s": [
+        0.18266069889068604,
+        0.12624725699424744,
+        0.1627192497253418,
+        0.1871052235364914,
+        0.17509199678897858,
+        0.2033759206533432,
+        0.07595375925302505
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "fixed",
+      "seed": 42,
+      "goal_base_m": [
+        -0.4,
+        0.0,
+        0.2905
+      ],
+      "steps": 579,
+      "success": true,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.7056526141924364,
+        -0.6809270275276168,
+        -1.8114048711402229,
+        1.6165870170192336,
+        -1.666586745296132,
+        0.7260357516245658,
+        -0.6342294507326782
+      ],
+      "final_distance_m": 0.049719139976117384,
+      "min_distance_m": 0.049719139976117384,
+      "max_tracking_error_rad": 0.07877342821429886,
+      "max_reference_rate_rad_s": [
+        0.18995511531829834,
+        0.1280074417591095,
+        0.16501931846141815,
+        0.19300627708435059,
+        0.16222189366817474,
+        0.21173609793186188,
+        0.07179884612560272
+      ],
+      "max_observation_abs_error": 4.0978193283081055e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 42,
+      "goal_base_m": [
+        -0.3839065927166055,
+        -0.0366729361487686,
+        0.2905
+      ],
+      "steps": 564,
+      "success": true,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.671999125577095,
+        -0.6591516836891722,
+        -1.7548738441059242,
+        1.6612870433806306,
+        -1.6235604862815376,
+        0.7367390495613904,
+        -0.6357165671790822
+      ],
+      "final_distance_m": 0.04953871022990849,
+      "min_distance_m": 0.04953871022990849,
+      "max_tracking_error_rad": 0.07729045371696694,
+      "max_reference_rate_rad_s": [
+        0.1871805489063263,
+        0.12744084000587463,
+        0.16344861686229706,
+        0.19322654604911804,
+        0.1612386405467987,
+        0.210484579205513,
+        0.07262857258319855
+      ],
+      "max_observation_abs_error": 3.91155481338501e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 43,
+      "goal_base_m": [
+        -0.4021551105948634,
+        -0.27373480581660203,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.101672804015915,
+        -0.5976758695846698,
+        -2.6526448249653285,
+        2.302463333433622,
+        -3.103181972803803,
+        0.816566036832504,
+        -1.02597924943218
+      ],
+      "final_distance_m": 0.21506243055849197,
+      "min_distance_m": 0.12561425150470715,
+      "max_tracking_error_rad": 0.06628144003893324,
+      "max_reference_rate_rad_s": [
+        0.16599300503730774,
+        0.12286215275526047,
+        0.1535482108592987,
+        0.19476845860481262,
+        0.1761118322610855,
+        0.20130698382854462,
+        0.07731775939464569
+      ],
+      "max_observation_abs_error": 6.891787052154541e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "target_mode": "random",
+      "seed": 44,
+      "goal_base_m": [
+        -0.48161517354891925,
+        -0.14513215513633618,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.2708610413738812,
+        -0.6299819226515548,
+        -2.750587961548184,
+        2.0671213894871747,
+        -3.103682268553378,
+        0.7733027176902344,
+        -0.9072218704843865
+      ],
+      "final_distance_m": 0.1776437512140878,
+      "min_distance_m": 0.10394624944519465,
+      "max_tracking_error_rad": 0.07338332006495704,
+      "max_reference_rate_rad_s": [
+        0.1797691285610199,
+        0.12618786096572876,
+        0.1606944501399994,
+        0.194829061627388,
+        0.17419379949569702,
+        0.20757204294204712,
+        0.07526426762342453
+      ],
+      "max_observation_abs_error": 7.078051567077637e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "fixed",
+      "seed": 42,
+      "goal_base_m": [
+        -0.4,
+        0.0,
+        0.2905
+      ],
+      "steps": 636,
+      "success": true,
+      "legacy_success": true,
+      "collision": false,
+      "timeout": false,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.691407151546474,
+        -0.6668925209358154,
+        -1.9292780226686532,
+        1.5948327987026067,
+        -1.8684526575546136,
+        0.7160728468325124,
+        -0.6663016221355226
+      ],
+      "final_distance_m": 0.04991886215615131,
+      "min_distance_m": 0.04991886215615131,
+      "max_tracking_error_rad": 0.07847541906600503,
+      "max_reference_rate_rad_s": [
+        0.18575726449489594,
+        0.12685663998126984,
+        0.1643143743276596,
+        0.18558639287948608,
+        0.16096137464046478,
+        0.2050197422504425,
+        0.07040120661258698
+      ],
+      "max_observation_abs_error": 4.0978193283081055e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 42,
+      "goal_base_m": [
+        -0.3839065927166055,
+        -0.0366729361487686,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": null,
+      "deployment_would_stop_step": null,
+      "deployment_distance_at_block_m": null,
+      "final_q_rad": [
+        -0.4157133382494585,
+        -0.6440191339877345,
+        -2.795039088678896,
+        1.8693612513745133,
+        -3.101875238243624,
+        0.787223166197608,
+        -0.8124265183313957
+      ],
+      "final_distance_m": 0.1093716321887927,
+      "min_distance_m": 0.05020665855053073,
+      "max_tracking_error_rad": 0.0769708255028562,
+      "max_reference_rate_rad_s": [
+        0.18266069889068604,
+        0.12624725699424744,
+        0.1627192497253418,
+        0.18565502762794495,
+        0.1698015332221985,
+        0.2033759206533432,
+        0.07123321294784546
+      ],
+      "max_observation_abs_error": 7.264316082000732e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 43,
+      "goal_base_m": [
+        -0.4021551105948634,
+        -0.27373480581660203,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits: joints=[5], q_rad=[-0.14167145296256317, -0.6045371098360772, -2.625108694143674, 2.2943429565864366, -3.106391382097324, 0.8534179133870828, -1.031976931536601]",
+      "deployment_would_stop_step": 1006,
+      "deployment_distance_at_block_m": 0.213407883857618,
+      "final_q_rad": [
+        -0.1340943348464258,
+        -0.5976428356818025,
+        -2.6624183517640154,
+        2.3203734473869218,
+        -3.107689540530403,
+        0.8702866164908878,
+        -1.0416579821682928
+      ],
+      "final_distance_m": 0.22343497676458454,
+      "min_distance_m": 0.12925568482887662,
+      "max_tracking_error_rad": 0.06576282904389724,
+      "max_reference_rate_rad_s": [
+        0.15867853164672852,
+        0.12135690450668335,
+        0.15266738831996918,
+        0.18625710904598236,
+        0.17509199678897858,
+        0.19113987684249878,
+        0.07595375925302505
+      ],
+      "max_observation_abs_error": 6.984919309616089e-08
+    },
+    {
+      "gravity_base_m_s2": [
+        0.0,
+        0.0,
+        9.81
+      ],
+      "target_mode": "random",
+      "seed": 44,
+      "goal_base_m": [
+        -0.48161517354891925,
+        -0.14513215513633618,
+        0.2905
+      ],
+      "steps": 1024,
+      "success": false,
+      "legacy_success": false,
+      "collision": false,
+      "timeout": true,
+      "deployment_blocked": "Measured position outside model limits: joints=[5], q_rad=[-0.31177969447643833, -0.6338995249050997, -2.735342275703173, 2.0622279624528446, -3.1061737958376368, 0.8180460972252717, -0.9197896706058811]",
+      "deployment_would_stop_step": 1011,
+      "deployment_distance_at_block_m": 0.18209459163245906,
+      "final_q_rad": [
+        -0.30630856731800193,
+        -0.6285053595599186,
+        -2.762676030044664,
+        2.07953150629253,
+        -3.1071952537406577,
+        0.829884403434914,
+        -0.9240868924448344
+      ],
+      "final_distance_m": 0.18926470017372468,
+      "min_distance_m": 0.11037804633935816,
+      "max_tracking_error_rad": 0.07299169690171398,
+      "max_reference_rate_rad_s": [
+        0.1743546426296234,
+        0.12488795071840286,
+        0.1599075347185135,
+        0.1871052235364914,
+        0.1729721873998642,
+        0.19953718781471252,
+        0.07389726489782333
+      ],
+      "max_observation_abs_error": 7.264316082000732e-08
+    }
+  ],
+  "devices_connected": false,
+  "policy_action_scale": 0.25,
+  "scope": "One fixed target and N random targets per gravity setting, all from selected seed-42 joint start. Legacy simulation continues after recording the first strict deployment guard failure; success_rate counts only successes without that guard failure. Gravity-only inversion keeps original base-frame geometry. Real controller, ceiling/tool, communication and low-follow dynamics are unmodeled."
+}
